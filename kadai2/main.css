@@ -1,0 +1,26 @@
+.display { 
+    font-size: 64px; 
+    font-weight: 500;
+    /*text-align: center;*/
+    font-family: system-ui, 
+    "Noto Sans JP", "Segoe UI",
+     Arial, sans-serif; 
+    font-variant-numeric: tabular-nums;
+    letter-spacing: 0.06em;
+    margin-left: 24px;
+
+}
+
+#hajimeru, #tomaru,#risetto {
+    font-size: 20px;
+    padding: 16px 25px;
+     margin-top: 40px;
+    
+}
+
+#hajimeru, #tomaru {
+    margin-right: 13px;
+}
+
+#hajimeru:disabled, #tomaru:disabled,#risetto:disabled
+{ opacity: .5; cursor: not-allowed; }
